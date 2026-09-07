@@ -198,6 +198,11 @@ mutant whose allele the draft failed to capture, which is exactly what `AM30` wa
 - **WT controls ARE made for metagenotype annotations** — one control per phenotype — and
   linked from the mutant annotation via the `compared to control` annotation extension.
   (`#78`, `#79`)
+- **The WT control metagenotype is created but not itself annotated** — it exists solely as
+  the `compared to control` target, and gets no phenotype annotation of its own (in
+  particular, not an "unaffected"/normal term). The 2020 PHI-Canto supplementary text's
+  phrase "the control metagenotype, and its corresponding phenotype" predates the Sept 2020
+  redesign and is superseded on this point. (Hsin-Yu Chang, `phi-weaver#9`, 2026-09-07)
 - **Combined WT-pathogen / WT-host metagenotypes were tried and abandoned** (Sept 2020). Use a
   `specified-WT-gene` metagenotype instead (e.g. `GT2+(PH1) / WT-Ta(bobwhite)`). (`#78`)
 - **`assayed_using` on protein-binding annotations is kept** even though it can duplicate the
