@@ -10,7 +10,7 @@ inputs:
 outputs:
   - QC report (pass / fail / needs-attention per check)
   - ranked list of unresolved issues and missing data
-  - "draft — not validated" marker
+  - '"draft — not validated" marker'
 ---
 
 # Curation QC

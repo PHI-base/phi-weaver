@@ -8,7 +8,7 @@ inputs:
 outputs:
   - per-item source + provenance (issue #/permalink/status, PMID, or freeform who/when)
   - per-item triage class (general rule / tool-or-ontology gap / worked example / paper-specific-only)
-  - "already covered vs genuinely new" verdict with the file(s) checked
+  - '"already covered vs genuinely new" verdict with the file(s) checked'
   - proposed CURATION-LESSONS.md row(s) + the specific durable edit, for sign-off
 ---
 
